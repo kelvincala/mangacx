@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* New Side Motion Effects */
+@keyframes sideFloat {
+  0% { transform: translateX(0); }
+  50% { transform: translateX(10px); }
+  100% { transform: translateX(0); }
+}
+
+@keyframes sideFloatReverse {
+  0% { transform: translateX(0); }
+  50% { transform: translateX(-10px); }
+  100% { transform: translateX(0); }
+}
+
+.card-move-right {
+  animation: sideFloat 4s ease-in-out infinite;
+}
+
+.card-move-left {
+  animation: sideFloatReverse 4s ease-in-out infinite;
+}
